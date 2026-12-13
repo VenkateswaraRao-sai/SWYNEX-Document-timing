@@ -13,7 +13,7 @@ This report documents waveforms, timing assumptions without physical signoff, an
 \- \*\*No physical signoff:\*\* All timing intervals, sample points (`10ns` per vector, sampled at `+5ns`), and waveform states represent behavioral/simulated assumptions only—no silicon signoff or physical timing signoff is claimed\[cite: 9, 10, 11].
 
 \- \*\*Waveform progression:\*\*
-
+First 10ns is for reset of circuit
 &#x20; - `T01–T07` (`0–70ns`, sampled at `5ns`..`65ns`): `reset = 0` with at least one control/data input at `0` -> `out = 0`.
 
 &#x20; - `T08` (`70–80ns`, sampled at `75ns`): `reset = 0`, `enable = 1`, `input\_a = 1`, `input\_b = 1` -> `out = 1` pulse/high state (`expected\_output = 1` matches `observed\_output = 1`).
